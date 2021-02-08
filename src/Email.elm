@@ -6,7 +6,7 @@ module Email exposing (EmailAddress, isValid, parse, toString)
 
 -}
 
-import Parser exposing ((|.), (|=), DeadEnd, Parser, andThen, chompIf, chompUntil, chompWhile, end, getChompedString, problem, run, succeed, symbol)
+import Parser exposing ((|.), (|=), DeadEnd, Parser, andThen, chompUntil, chompWhile, end, getChompedString, problem, run, succeed, symbol)
 
 
 {-| A model for representing an email. This is exposed, but you'll probably only use it is using parseEmailAddress
