@@ -121,6 +121,9 @@ invalidEmails =
     , { description = "domain part ends with a dot"
       , email = "email@domain."
       }
+    , { description = "domain part is whitespace - not quoted"
+      , email = "email@ "
+      }
     ]
 
 
